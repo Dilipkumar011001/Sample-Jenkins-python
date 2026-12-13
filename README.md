@@ -11,6 +11,7 @@ This project demonstrates setting up a basic Continuous Integration (CI) pipelin
   Choose pipeline script and write the content of "pipeline_script" in that.
 
 4- Save and Click build to trigger pipeline.
+okkk
 
 ## What to Expect:
 
